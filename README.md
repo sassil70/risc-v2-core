@@ -1,4 +1,4 @@
-# risc-v2-core  
+# risc-v2-core
 
 A short description of what this project does.
 
